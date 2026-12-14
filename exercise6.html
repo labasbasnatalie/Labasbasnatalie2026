@@ -1,0 +1,81 @@
+<html>
+    <head>
+        <title>CCWD Freedom of Information Request Form</title>
+    </head>
+    <body>
+        <form action="#" method="post">
+            <p>
+                <label for="tracking_no">CCWD FOI Request Tracking No.:</label>
+                <input type="text" id="tracking_no" name="tracking_no">
+            </p>
+
+            <h1>CCWD FREEDOM OF INFORMATION REQUEST FORM</h1>
+
+            <h2>A. Requesting Party</h2>
+
+            <fieldset>
+                <legend>1. Full Name</legend>
+                <label for="surname">Surname</label>
+                <input type="text" id="surname" name="surname" required>
+                <label for="first_name">First</label>
+                <input type="text" id="first_name" name="first_name" required>
+                <label for="middle_initial">M.I.</label>
+                <input type="text" id="middle_initial" name="middle_initial" maxlength="2" size="2">
+            </fieldset>
+
+            <fieldset>
+                <legend>2. Complete Address</legend>
+                <label for="house_no">House No.</label>
+                <input type="text" id="house_no" name="house_no">
+                <label for="street">Street</label>
+                <input type="text" id="street" name="street">
+                <label for="brgy">Brgy.</label>
+                <input type="text" id="brgy" name="brgy">
+                <label for="city">City/Municipality</label>
+                <input type="text" id="city" name="city">
+            </fieldset>
+
+            <fieldset>
+                <legend>3. Contact Information</legend>
+                <label for="landline">Landline No.</label>
+                <input type="tel" id="landline" name="landline">
+                <label for="mobile">Mobile No.</label>
+                <input type="tel" id="mobile" name="mobile">
+                <label for="email">email Address</label>
+                <input type="email" id="email" name="email">
+            </fieldset>
+
+            <fieldset>
+                <legend>4. Proof of Identity/Evidence of Authority (Please attached photocopy of valid ID)</legend>
+                <label for="id_type">ID</label>
+                <input type="text" id="id_type" name="id_type">
+                <label for="id_no">ID No.</label>
+                <input type="text" id="id_no" name="id_no">
+            </fieldset>
+
+            <h2>B. Requested Information/Document</h2>
+
+            <fieldset>
+                <legend>1. Title of Document/Information</legend>
+                <label for="document_title"><i>(Detailed description of the information including the date or period of the document requested)</i></label><br>
+                <textarea id="document_title" name="document_title" rows="5" cols="60" required></textarea>
+            </fieldset>
+
+            <fieldset>
+                <legend>2. Purpose of the Request</legend>
+                <textarea id="purpose" name="purpose" rows="4" cols="60" required></textarea>
+            </fieldset>
+
+            <fieldset>
+                <legend>3. Other Relevant Information</legend>
+                <textarea id="other_info" name="other_info" rows="4" cols="60"></textarea>
+            </fieldset>
+
+            <p>
+                <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+            </p>
+        </form>
+        <p><a href="index.html">&#8592; Back to Homepage</a></p>
+    </body>
+</html>
